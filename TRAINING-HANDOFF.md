@@ -69,3 +69,7 @@ Latest checkpoint: Video 4 Mobile Device Networks watched and practiced; simulat
 - [Guided Ubuntu and SSH setup](09-Linux-Administration/GUIDED-UBUNTU-SSH-SETUP.md): key login verified; hardening drop-in entered, validation/reload/fresh login tests pending. LAB-007 and LAB-009 in progress, not completed. Next command on Ubuntu: sudo sshd -t. Keep existing sessions open. Then verify effective settings before reload and test fresh access.
 - Resume flashcard review and Video 5 after hardening. Existing career and certification direction unchanged; governance/FinOps alternatives discussed only.
 - Tracker totals: 124 registered, 1 completed guided, 107 planned, 13 not started, 2 in progress, 1 documentation pending.
+
+
+## Verified SSH exercise completion — 2026-11-30
+Supersedes pending SSH validation above. Learner screenshots confirm syntax validation without errors, effective public-key yes/password no/keyboard-interactive no, successful service reload, fresh public-key login, password-only attempt rejected (Permission denied (publickey)), private-key passphrase set and fresh login with agent disabled and explicit identity after passphrase prompt. Guided exercise complete; broader LAB-007 and LAB-009 remain in progress. One standard security update now reported available; review and apply during maintenance. No credentials or screenshots published. Next coursework: delayed independent terminology recall, then Video 5 Mobile Device Management when ready.

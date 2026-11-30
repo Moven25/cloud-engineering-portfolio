@@ -15,3 +15,7 @@ Run sudo sshd -t; inspect effective settings with sudo sshd -T; only after succe
 Illustrative scenario: 40 idle employees at $35/hour, three hours onsite versus half an hour remote. Potential avoided idle labor cost = $3,500, not realized cash savings. Remote access reduces response delay when network and SSH remain available.
 
 No credentials, host identifiers, raw screenshots or private grades published. Formal LAB-007 and LAB-009 remain in progress; independent administration and broader hardening/logging still required.
+
+
+## Verified SSH exercise completion — 2026-11-30
+Supersedes pending SSH validation above. Learner screenshots confirm syntax validation without errors, effective public-key yes/password no/keyboard-interactive no, successful service reload, fresh public-key login, password-only attempt rejected (Permission denied (publickey)), private-key passphrase set and fresh login with agent disabled and explicit identity after passphrase prompt. Guided exercise complete; broader LAB-007 and LAB-009 remain in progress. One standard security update now reported available; review and apply during maintenance. No credentials or screenshots published. Next coursework: delayed independent terminology recall, then Video 5 Mobile Device Management when ready.
