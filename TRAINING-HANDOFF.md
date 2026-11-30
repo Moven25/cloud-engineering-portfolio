@@ -1,6 +1,6 @@
 # Master training handoff
 
-Last updated: 2026-11-27. Public-safe continuity record; not a private assessment log.
+Last updated: 2026-11-30. Public-safe continuity record; not a private assessment log.
 
 ## Current checkpoint
 - Curriculum established: 26 categories, 124 registered assignments; 1 completed (guided), 107 planned, 15 not started, 0 in progress, LAB-005 documentation pending (guided audio troubleshooting performed).
@@ -62,3 +62,10 @@ Use selectable multiple-choice questions with immediate feedback during practice
 Use a flexible five-hour baseline: retention 30m, coursework 60m, hands-on labs 90m, independent problem-solving 45m, assessment 30m, professional development 15m, documentation 30m. This supersedes conflicting daily time splits, not the per-lesson sequence. Introduce 3–5 terms per block with workplace associations, own-word explanations and delayed recall at 1/3/7/14/30 days. Record assisted, recognition and independent recall separately in private records. Allow noncritical terminology gaps to remain in scheduled review while advancing; prerequisite and safety gaps must be resolved first. Retain 85% knowledge, 90% terminology and independent practical gates. Progress guided to assisted to requirements-only to unfamiliar faults to engineering defense. Use official documentation and representative external assessments; distinguish simulations from actual tool execution. Introduce Jira, Windows/Sysinternals, AD/PowerShell/Intune, Wireshark/Packet Tracer, Linux/Bash/Python/Git/VS Code, AWS CLI/Console/Terraform, Docker/GitHub Actions/Kubernetes, CloudWatch/Grafana/Prometheus and Bedrock/SageMaker AI/API/vector databases as prerequisites and compatibility permit. Local first; no paid resources without approval. Use professional simulated ticket forms with findings, confirmed cause, resolution, verification, preventive recommendations, status and supervisor review. Do not claim actual Jira use until configured.
 
 Latest checkpoint: Video 4 Mobile Device Networks watched and practiced; simulated mobile app cellular connectivity ticket MOB-004 and interview exercise completed in conversation, sanitized documentation pending. Next session: delayed terminology review then Video 5 Mobile Device Management if prerequisites permit. No formal lab count change. Private scores excluded.
+
+## Latest verified checkpoint (2026-11-30; supersedes older next-action notes)
+- Core 1 videos 1–4 watched and practiced; next Video 5 Mobile Device Management after delayed terminology review. Private flashcard outcomes remain outside GitHub.
+- Mobile connectivity activities and simulated MOB-004 completed in conversation; not additional formal lab completions. Jira service desk and linked internal Confluence knowledge base configured; internal article search/open verified. No actual ticket completion claimed.
+- [Guided Ubuntu and SSH setup](09-Linux-Administration/GUIDED-UBUNTU-SSH-SETUP.md): key login verified; hardening drop-in entered, validation/reload/fresh login tests pending. LAB-007 and LAB-009 in progress, not completed. Next command on Ubuntu: sudo sshd -t. Keep existing sessions open. Then verify effective settings before reload and test fresh access.
+- Resume flashcard review and Video 5 after hardening. Existing career and certification direction unchanged; governance/FinOps alternatives discussed only.
+- Tracker totals: 124 registered, 1 completed guided, 107 planned, 13 not started, 2 in progress, 1 documentation pending.

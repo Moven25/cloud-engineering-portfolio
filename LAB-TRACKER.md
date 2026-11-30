@@ -8,9 +8,9 @@
 | LAB-004 | DNS Troubleshooting | Not started | — |
 | LAB-005 | Audio Troubleshooting Case Study | Documentation pending (guided troubleshooting already performed) | — |
 | LAB-006 | PowerShell Fundamentals | Not started | — |
-| LAB-007 | Linux system administration | Not started | — |
+| LAB-007 | Linux system administration | In progress (guided) | [Setup checkpoint](09-Linux-Administration/GUIDED-UBUNTU-SSH-SETUP.md) |
 | LAB-008 | Network subnetting and routing | Not started | — |
-| LAB-009 | Security hardening and logging | Not started | — |
+| LAB-009 | Security hardening and logging | In progress (guided) | [SSH checkpoint](09-Linux-Administration/GUIDED-UBUNTU-SSH-SETUP.md) |
 | LAB-010 | Identity and least privilege | Not started | — |
 | LAB-011 | Cloud network deployment | Not started | — |
 | LAB-012 | Cloud compute and monitoring | Not started | — |
