@@ -53,3 +53,7 @@ Use [workplace simulation protocol](WORKPLACE-SIMULATION-PROTOCOL.md) starting w
 Follow [integrated learning progression](INTEGRATED-LEARNING-PROGRESSION.md), [networking curriculum](NETWORKING-MASTER-CURRICULUM.md), [coding roadmap](CODING-PROFICIENCY-ROADMAP.md) and [certification strategy](CERTIFICATION-PREPARATION-STRATEGY.md). These supersede conflicting earlier certification or sequencing recommendations. Preserve existing assignments, evidence, assessment standards and workplace simulations. All new targets are planned.
 
 Next session remains retention review of mobile videos 1–3, then next mobile networking lesson. Detailed video 2/3 records and LAB-005 documentation pending. No progress change.
+
+
+## Approved interactive assessment update (2026-11-29)
+Use selectable multiple-choice questions with immediate feedback during practice; formal assessments withhold feedback until submission. Track first-attempt correct/incorrect counts, missed concepts, attempts, retest scores and next review dates in a private learner record, never public GitHub. Retain original scores; review missed items and use fresh differently worded questions for reassessment. Review at 1, 3, 7, 14 and 30 days. Preserve 85% knowledge, 90% terminology and independent practical gates; continue oral recall, flashcards and labs. At session end capture actual quiz results in private storage or request a result summary if inaccessible; do not assume widget results persist across chats. Private record not yet established; no scores inferred.
