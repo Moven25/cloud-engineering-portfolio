@@ -30,3 +30,22 @@ Follow [integrated learning progression](INTEGRATED-LEARNING-PROGRESSION.md), [n
 - [AWS certifications](https://aws.amazon.com/certification/)
 - [HashiCorp certifications](https://developer.hashicorp.com/certifications)
 - [CompTIA](https://www.comptia.org/)
+
+
+## Approved source and technical validation standard (2026-11-30)
+Apply [Training Source and Technical Validation Standard](TRAINING-SOURCE-VALIDATION-STANDARD.md) to significant lessons, labs, Jira acceptance reviews and portfolio evidence. Use exact consulted sources, version/date, independent external assessments and reproducible tests; disclose gaps and correct errors. Preserve current curriculum, certification sequence, private grades and verified progress. Next lesson: Video 5 Mobile Device Management, with deferred retention review rescheduled; KAN-1 is planned, not complete.
+
+## Additional candidate primary and educational references (verify exact content before use)
+- [Ubuntu Server](https://documentation.ubuntu.com/server/)
+- [Microsoft Intune](https://learn.microsoft.com/en-us/intune/)
+- [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)
+- [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks)
+- [OWASP](https://owasp.org/)
+- [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course)
+- [Hugging Face Learn](https://huggingface.co/learn)
+- [MIT OpenCourseWare](https://ocw.mit.edu/)
+- [NYU Damodaran](https://pages.stern.nyu.edu/~adamodar/)
+- [Harvard Business Review](https://hbr.org/)
+- [PMI](https://www.pmi.org/)
+- [Scrum Guide](https://scrumguides.org/)
+These are recommended reference entry points, not a completed content audit. Check access and cost before use.

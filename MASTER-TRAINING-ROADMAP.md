@@ -50,3 +50,7 @@ Follow [workplace simulation protocol](WORKPLACE-SIMULATION-PROTOCOL.md) across 
 
 ## Integrated progression refinement (2026-11-27)
 Follow [integrated learning progression](INTEGRATED-LEARNING-PROGRESSION.md), [networking curriculum](NETWORKING-MASTER-CURRICULUM.md), [coding roadmap](CODING-PROFICIENCY-ROADMAP.md) and [certification strategy](CERTIFICATION-PREPARATION-STRATEGY.md). These supersede conflicting earlier certification or sequencing recommendations. Preserve existing assignments, evidence, assessment standards and workplace simulations. All new targets are planned.
+
+
+## Approved source and technical validation standard (2026-11-30)
+Apply [Training Source and Technical Validation Standard](TRAINING-SOURCE-VALIDATION-STANDARD.md) to significant lessons, labs, Jira acceptance reviews and portfolio evidence. Use exact consulted sources, version/date, independent external assessments and reproducible tests; disclose gaps and correct errors. Preserve current curriculum, certification sequence, private grades and verified progress. Next lesson: Video 5 Mobile Device Management, with deferred retention review rescheduled; KAN-1 is planned, not complete.
