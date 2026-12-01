@@ -77,3 +77,6 @@ Supersedes pending SSH validation above. Learner screenshots confirm syntax vali
 
 ## Approved source and technical validation standard (2026-11-30)
 Apply [Training Source and Technical Validation Standard](TRAINING-SOURCE-VALIDATION-STANDARD.md) to significant lessons, labs, Jira acceptance reviews and portfolio evidence. Use exact consulted sources, version/date, independent external assessments and reproducible tests; disclose gaps and correct errors. Preserve current curriculum, certification sequence, private grades and verified progress. Next lesson: Video 5 Mobile Device Management, with deferred retention review rescheduled; KAN-1 is planned, not complete.
+
+## Vocabulary closure and accelerated certification target (2026-12-01)
+Follow [vocabulary protocol](VOCABULARY-PROTOCOL.md) at every lesson closure and weekly review. Private register and scores stay private. Target Security+ by February 12, 2027, with January 29 stretch target subject to readiness; proposed 32 hours/week. No change to verified lab counts. Resume delayed recall and Video 5; administrative audit gaps do not block coursework.
