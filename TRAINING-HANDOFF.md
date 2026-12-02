@@ -84,3 +84,7 @@ Follow [vocabulary protocol](VOCABULARY-PROTOCOL.md) at every lesson closure and
 
 ## Approved integrated acceleration — 2026-12-02
 Follow [Integrated A+ and Security+ accelerated curriculum](INTEGRATED-APLUS-SECURITYPLUS-PLAN.md) for current sequencing and 300-hour provisional budget. Both A+ foundational courses before Security+; integrate selected Network+ and security in the same blocks. No A+/Network+ exams. Feb 10–14 exam target conditional on qualification; supersedes conflicting earlier deadlines and sequencing. Preserve all existing lab IDs, evidence, private assessment practices, long-term engineering curriculum and certification order. No completion claims or spending authorization. Source-index audit completed; official subobjective ledger reconciliation and exam version confirmation remain open. Next MDM video and integrated activity, then networking.
+
+
+## Approved Consulting OS overlay — 2026-12-02
+Follow [Consulting OS progressive capstone](15-Capstone-Projects/CONSULTING-OS.md). Preserve all 124 IDs and four existing capstones; no status changes. Concurrent A+ and Security+ instruction starts now; both A+ courses before Security+ exam, Feb 10–14 conditional. Use existing 300-hour allocation; no separate project workload before exam. Next: delayed recall, Mobile Device Management and aligned security activity. Two verified LinkedIn posts weekly, optional third; manual approval. No paid resources or real client data.
