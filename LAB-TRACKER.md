@@ -148,3 +148,20 @@ Follow [Integrated A+ and Security+ accelerated curriculum](INTEGRATED-APLUS-SEC
 
 ## Approved Consulting OS overlay — 2026-12-02
 Follow [Consulting OS progressive capstone](15-Capstone-Projects/CONSULTING-OS.md). Preserve all 124 IDs and four existing capstones; no status changes. Concurrent A+ and Security+ instruction starts now; both A+ courses before Security+ exam, Feb 10–14 conditional. Use existing 300-hour allocation; no separate project workload before exam. Next: delayed recall, Mobile Device Management and aligned security activity. Two verified LinkedIn posts weekly, optional third; manual approval. No paid resources or real client data.
+
+## Approved enterprise vendor integration — 2026-12-02
+Preserve all 124 lab IDs, original objectives, four existing capstones and Consulting OS. No status changes. Reuse shared scenarios and evidence; assess each product independently. Mapping below. Introduce exam-aligned concepts before Security+ only within the existing 300-hour budget; deeper vendor practice after exam. Estimated incremental time 12–20 hours, not a cap or mastery guarantee. No paid resources without approval; verify licensing, ARM compatibility and authorized isolated lab access. If unavailable, use equivalent tools for foundational objectives and mark vendor practice pending, not completed. AWS remains primary; no new certification requirement.
+
+| Existing ID | Vendor extension and independent acceptance evidence |
+| --- | --- |
+| LAB-044 | Palo Alto NGFW: zones, policy, NAT, application identification; verify allowed/denied flows and logs; rollback. |
+| LAB-057 | Splunk: ingest synthetic Windows/Linux logs, SPL queries, dashboard and alert; independently investigate an unfamiliar event. |
+| LAB-059 | Tenable Nessus: authorized isolated scan, prioritize findings, remediate and rescan; record false positives and limitations. |
+| LAB-060 | Tenable findings: risk register, business impact, remediation owner and residual risk. |
+| LAB-066 | GitLab: branch, merge request, review and conflict resolution; preserve GitHub practice. |
+| LAB-015 | GitLab CI/CD: runner, pipeline, tests, protected secrets, failed release and rollback; retain GitHub Actions. |
+| LAB-084 | GitLab security scanning where licensed; dependency findings, remediation and verification. |
+| LAB-085 | GitLab pipeline deploys a Kubernetes test workload; verify health and rollback. |
+| LAB-091 | Splunk-supported incident timeline, evidence, root cause and prevention; Jira ticket and Confluence handoff. |
+
+Timing: Palo Alto concepts Dec–Jan, deeper Mar–Jul (4–6 extra hours); Splunk concepts Jan, practice Feb–Apr (3–5); Tenable concepts Jan, practice Feb–Apr (2–4); GitLab Mar–Nov (3–5). Total 12–20 estimated incremental hours. Retain original independent assessments and extend time if necessary. Integrated scenario: Jira incident, Splunk logs, authorized Tenable scan, firewall review, Linux remediation, GitLab change review, rescan, Confluence handoff. No claim of actual product access or production deployment. Future employer-driven additions should first map to existing objectives, then assess gaps and time before approval.
