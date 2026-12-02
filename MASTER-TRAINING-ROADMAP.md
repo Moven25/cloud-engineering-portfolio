@@ -54,3 +54,7 @@ Follow [integrated learning progression](INTEGRATED-LEARNING-PROGRESSION.md), [n
 
 ## Approved source and technical validation standard (2026-11-30)
 Apply [Training Source and Technical Validation Standard](TRAINING-SOURCE-VALIDATION-STANDARD.md) to significant lessons, labs, Jira acceptance reviews and portfolio evidence. Use exact consulted sources, version/date, independent external assessments and reproducible tests; disclose gaps and correct errors. Preserve current curriculum, certification sequence, private grades and verified progress. Next lesson: Video 5 Mobile Device Management, with deferred retention review rescheduled; KAN-1 is planned, not complete.
+
+
+## Approved integrated acceleration — 2026-12-02
+Follow [Integrated A+ and Security+ accelerated curriculum](INTEGRATED-APLUS-SECURITYPLUS-PLAN.md) for current sequencing and 300-hour provisional budget. Both A+ foundational courses before Security+; integrate selected Network+ and security in the same blocks. No A+/Network+ exams. Feb 10–14 exam target conditional on qualification; supersedes conflicting earlier deadlines and sequencing. Preserve all existing lab IDs, evidence, private assessment practices, long-term engineering curriculum and certification order. No completion claims or spending authorization. Source-index audit completed; official subobjective ledger reconciliation and exam version confirmation remain open. Next MDM video and integrated activity, then networking.

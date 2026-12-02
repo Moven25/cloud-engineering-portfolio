@@ -12,3 +12,7 @@ Planned integrated A+/Network+ depth, not a separate mandatory exam course. Use 
 | 8 | AWS VPC, routes, gateways, SG/NACL, DNS, load balancing, flow logs | 30 |
 Total 150 hours provisional, spread across foundations and cloud phases, not additional to overall schedule. Use existing LAB-003/004/008, 040–047 and cloud labs 070–079. Packet Tracer for simulation, Wireshark for authorized captures, Windows/Linux CLI for diagnostics. No real third-party network probing.
 Gate: explain packet path, calculate subnets, design segmented network, configure and verify routing/security, diagnose unfamiliar DNS/DHCP/connectivity failures, document and defend design. Start guided then independent; advanced AWS implementation later. No Network+ exam required.
+
+
+## Approved integrated acceleration — 2026-12-02
+Follow [Integrated A+ and Security+ accelerated curriculum](INTEGRATED-APLUS-SECURITYPLUS-PLAN.md) for current sequencing and 300-hour provisional budget. Both A+ foundational courses before Security+; integrate selected Network+ and security in the same blocks. No A+/Network+ exams. Feb 10–14 exam target conditional on qualification; supersedes conflicting earlier deadlines and sequencing. Preserve all existing lab IDs, evidence, private assessment practices, long-term engineering curriculum and certification order. No completion claims or spending authorization. Source-index audit completed; official subobjective ledger reconciliation and exam version confirmation remain open. Next MDM video and integrated activity, then networking.

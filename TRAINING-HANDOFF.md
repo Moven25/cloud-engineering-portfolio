@@ -80,3 +80,7 @@ Apply [Training Source and Technical Validation Standard](TRAINING-SOURCE-VALIDA
 
 ## Vocabulary closure and accelerated certification target (2026-12-01)
 Follow [vocabulary protocol](VOCABULARY-PROTOCOL.md) at every lesson closure and weekly review. Private register and scores stay private. Target Security+ by February 12, 2027, with January 29 stretch target subject to readiness; proposed 32 hours/week. No change to verified lab counts. Resume delayed recall and Video 5; administrative audit gaps do not block coursework.
+
+
+## Approved integrated acceleration — 2026-12-02
+Follow [Integrated A+ and Security+ accelerated curriculum](INTEGRATED-APLUS-SECURITYPLUS-PLAN.md) for current sequencing and 300-hour provisional budget. Both A+ foundational courses before Security+; integrate selected Network+ and security in the same blocks. No A+/Network+ exams. Feb 10–14 exam target conditional on qualification; supersedes conflicting earlier deadlines and sequencing. Preserve all existing lab IDs, evidence, private assessment practices, long-term engineering curriculum and certification order. No completion claims or spending authorization. Source-index audit completed; official subobjective ledger reconciliation and exam version confirmation remain open. Next MDM video and integrated activity, then networking.
