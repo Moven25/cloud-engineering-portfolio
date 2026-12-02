@@ -24,3 +24,8 @@ Use a flexible five-hour baseline: retention 30m, coursework 60m, hands-on labs 
 
 ## Approved integrated acceleration — 2026-12-02
 Follow [Integrated A+ and Security+ accelerated curriculum](INTEGRATED-APLUS-SECURITYPLUS-PLAN.md) for current sequencing and 300-hour provisional budget. Both A+ foundational courses before Security+; integrate selected Network+ and security in the same blocks. No A+/Network+ exams. Feb 10–14 exam target conditional on qualification; supersedes conflicting earlier deadlines and sequencing. Preserve all existing lab IDs, evidence, private assessment practices, long-term engineering curriculum and certification order. No completion claims or spending authorization. Source-index audit completed; official subobjective ledger reconciliation and exam version confirmation remain open. Next MDM video and integrated activity, then networking.
+
+
+## Enterprise vendor integration — 2026-12-02
+Integrate vendor concepts into existing blocks, deeper practice after Security+; 12–20 incremental hours estimated, extend if competency requires. Preserve 124 IDs and all original objectives.
+Canonical mapping: root LAB-TRACKER.md. All additions planned; no paid resources without approval.

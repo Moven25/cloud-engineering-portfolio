@@ -49,3 +49,8 @@ See [workplace protocol](WORKPLACE-SIMULATION-PROTOCOL.md).
 Follow [integrated learning progression](INTEGRATED-LEARNING-PROGRESSION.md), [networking curriculum](NETWORKING-MASTER-CURRICULUM.md), [coding roadmap](CODING-PROFICIENCY-ROADMAP.md) and [certification strategy](CERTIFICATION-PREPARATION-STRATEGY.md). These supersede conflicting earlier certification or sequencing recommendations. Preserve existing assignments, evidence, assessment standards and workplace simulations. All new targets are planned.
 
 Refined planned targets: Python 4, Terraform 4, Bash 3–4, PowerShell 3, SQL 3, YAML/JSON 4, JavaScript 2. AI infrastructure specialization planned, independent level 4 design/deployment/troubleshooting with level 5 tradeoff defense as stretch. See coding roadmap for evidence.
+
+
+## Enterprise vendor integration — 2026-12-02
+Vendor targets: Palo Alto policy and flow validation; Splunk SPL investigation; Tenable scan/remediation/rescan; GitLab merge request and pipeline. Target level 3 then 4; no scores or mastery claimed.
+Canonical mapping: root LAB-TRACKER.md. All additions planned; no paid resources without approval.

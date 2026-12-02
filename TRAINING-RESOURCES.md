@@ -49,3 +49,8 @@ Apply [Training Source and Technical Validation Standard](TRAINING-SOURCE-VALIDA
 - [PMI](https://www.pmi.org/)
 - [Scrum Guide](https://scrumguides.org/)
 These are recommended reference entry points, not a completed content audit. Check access and cost before use.
+
+
+## Enterprise vendor integration — 2026-12-02
+Candidate official resources (availability and compatibility not verified): https://docs.gitlab.com/ ; https://docs.paloaltonetworks.com/ ; https://help.splunk.com/ ; https://docs.tenable.com/ . Verify license, ARM and cost before use.
+Canonical mapping: root LAB-TRACKER.md. All additions planned; no paid resources without approval.

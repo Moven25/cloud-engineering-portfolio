@@ -28,3 +28,8 @@ Apply [Training Source and Technical Validation Standard](TRAINING-SOURCE-VALIDA
 
 ## Approved integrated acceleration — 2026-12-02
 Follow [Integrated A+ and Security+ accelerated curriculum](INTEGRATED-APLUS-SECURITYPLUS-PLAN.md) for current sequencing and 300-hour provisional budget. Both A+ foundational courses before Security+; integrate selected Network+ and security in the same blocks. No A+/Network+ exams. Feb 10–14 exam target conditional on qualification; supersedes conflicting earlier deadlines and sequencing. Preserve all existing lab IDs, evidence, private assessment practices, long-term engineering curriculum and certification order. No completion claims or spending authorization. Source-index audit completed; official subobjective ledger reconciliation and exam version confirmation remain open. Next MDM video and integrated activity, then networking.
+
+
+## Enterprise vendor integration — 2026-12-02
+Assess each vendor separately with unfamiliar tasks and reproducible evidence. Simulations and equivalent tools do not establish vendor proficiency. Preserve original gates and private scores.
+Canonical mapping: root LAB-TRACKER.md. All additions planned; no paid resources without approval.

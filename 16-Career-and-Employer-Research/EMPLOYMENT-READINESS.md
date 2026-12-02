@@ -15,3 +15,8 @@ Use [workplace protocol](../WORKPLACE-SIMULATION-PROTOCOL.md) at each gate: cust
 
 ## Integrated progression refinement (2026-11-27)
 Follow [integrated learning progression](../INTEGRATED-LEARNING-PROGRESSION.md), [networking curriculum](../NETWORKING-MASTER-CURRICULUM.md), [coding roadmap](../CODING-PROFICIENCY-ROADMAP.md) and [certification strategy](../CERTIFICATION-PREPARATION-STRATEGY.md). These supersede conflicting earlier certification or sequencing recommendations. Preserve existing assignments, evidence, assessment standards and workplace simulations. All new targets are planned.
+
+
+## Enterprise vendor integration — 2026-12-02
+After Security+ prioritize Tier 2 and junior systems administration if independently qualified; technical IAM/security and direct cloud remain alternatives. Vendor evidence strengthens fit but is not a universal prerequisite. Do not delay suitable applications solely for vendor training.
+Canonical mapping: root LAB-TRACKER.md. All additions planned; no paid resources without approval.

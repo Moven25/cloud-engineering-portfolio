@@ -24,3 +24,8 @@ For each lesson, extract essential terms from the actual lesson and distinguish 
 | Problem scoping | Determine affected users, workloads, timing and recent changes. |
 
 Practice: explain why 94% memory utilization warrants investigation but does not automatically justify a RAM upgrade. Explain why an updated spreadsheet can increase CPU demand without defective hardware. Distinguish guest specifications from host hardware. These are review prompts, not evidence of independent mastery.
+
+
+## Enterprise vendor integration — 2026-12-02
+Planned terminology, teach and assess when introduced: NGFW (next-generation firewall), SIEM (security information and event management), SPL (Search Processing Language), vulnerability remediation, rescan, merge request, runner, CI/CD. Do not mark learned before assessment.
+Canonical mapping: root LAB-TRACKER.md. All additions planned; no paid resources without approval.
