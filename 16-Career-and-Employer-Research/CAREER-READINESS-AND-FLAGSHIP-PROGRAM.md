@@ -31,3 +31,16 @@ After exam or when an actual interview warrants it: research role/location range
 
 ## Independent assessment and portfolio defense
 After guided learning, use requirements-only unfamiliar tasks with AI/chat/code generation off; official docs allowed only if assessment specifies, closed-book recall separately. Learner records commands, tests and assistance honestly; trainer cannot independently observe all off-chat actions. Require live explanation, diagram redraw, unfamiliar fault diagnosis, small change, tests/rollback and business/security defense. Apply existing weighted rubric (30 practical, 25 troubleshooting, 20 understanding, 15 communication, 10 judgment); proposed defense threshold 85%, mandatory safety/security/integrity and independent practical gates. If failed, remediate then fresh variant; no completion or proficiency claim until evidence reviewed. Keep scores private. AI-assisted practice remains available outside independent assessment.
+
+
+## Approved video communication and recruiter engagement module — 2026-12-05
+Use Loom or equivalent screen recorder; no paid subscription required. Inspired by the creator's video outreach framework, not a guarantee of recruiter response. Practice five formats:
+- Professional introduction (60 seconds): background, demonstrated skills, career direction.
+- Personalized recruiter outreach (60–90 seconds): specific role, company motivation, relevant evidence, concise invitation to connect; work authorization only when relevant, no sensitive documents.
+- Technical project demonstration (3–5 minutes): requirements, architecture, live operation, troubleshooting and verified results.
+- Executive presentation (3–5 minutes): business problem, costs, risks, alternatives and recommendation.
+- Recruiter relationship response (30–60 seconds): politely decline unsuitable roles, explain target roles and maintain relationship; ordinary text is equally acceptable when preferred.
+
+Progress from coached foundational teach-back to unscripted explanations, screen demonstrations and unexpected follow-up questions. Review recordings for clarity, accuracy, pacing, filler words, professional delivery, audience fit and business judgment. Use existing communication rubric; keep feedback private. Each flagship portfolio package should include a sanitized demo alongside architecture, code, business report, four posts and independent defense; publication requires learner approval. Never expose credentials, customer data or private screens. Video is optional for outreach, not proof of identity or independent competence by itself. No unsolicited mass video messages. Track response rates privately without assuming causation.
+
+Before Security+ use existing professional development time only (short 30–60 second teach-backs); defer intensive recording and outreach until after exam or actual interview need. Preserve Feb 10–14 target, all existing lab IDs, checkpoint and assessment gates. No recording, publishing or messaging performed by this curriculum update.
