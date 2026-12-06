@@ -44,3 +44,7 @@ Future projects will include reviewed changes, incident reports, design decision
 
 ## Planned flagship tracks
 [Cost intelligence, disaster recovery, monitoring and incident response, and AI infrastructure](16-Career-and-Employer-Research/CAREER-READINESS-AND-FLAGSHIP-PROGRAM.md) are planned learning tracks, not verified completed projects.
+
+
+## Planned flagship tracks
+[Cost intelligence, disaster recovery, monitoring and incident response, and AI infrastructure](16-Career-and-Employer-Research/CAREER-READINESS-AND-FLAGSHIP-PROGRAM.md) are planned learning tracks, not verified completed projects.
