@@ -11,3 +11,7 @@ Use fictional enterprise, requirements, sanitized evidence and independent expla
 
 ## Workplace acceptance overlay
 All capstones include prioritized backlog, ambiguous requirement clarification, inherited component review, tested change/rollback, incident or recovery exercise, design defense and handoff. Use [protocol](../WORKPLACE-SIMULATION-PROTOCOL.md).
+
+
+## Flagship portfolio overlay
+See [approved flagship program](../16-Career-and-Employer-Research/CAREER-READINESS-AND-FLAGSHIP-PROGRAM.md) for cost intelligence, disaster recovery, incident response and AI infrastructure mapped onto existing work. Preserve all original gates and IDs.
