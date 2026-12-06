@@ -38,3 +38,7 @@ Do not upload operating-system license keys, personal email addresses, account t
 - [ ] Obtain spending approval before paid cloud resources; set alerts and verify cleanup and residual charges. Alerts are not hard caps.
 - [ ] Include requirements, tests, controls, costs and recovery evidence as appropriate.
 - [ ] Add only verified projects to PROJECT-INDEX.md; preserve existing lab status.
+
+
+## Flagship publishing
+Use four evidence-based posts per flagship as defined in [program](16-Career-and-Employer-Research/CAREER-READINESS-AND-FLAGSHIP-PROGRAM.md); no posts sent without learner approval.
