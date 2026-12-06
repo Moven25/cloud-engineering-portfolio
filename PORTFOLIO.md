@@ -40,3 +40,7 @@ Professional contact: [GitHub profile](https://github.com/Moven25).
 
 ## Planned workplace practice
 Future projects will include reviewed changes, incident reports, design decisions and operational handoffs where verified. See [training methodology](WORKPLACE-SIMULATION-PROTOCOL.md); these are planned simulations, not employment experience.
+
+
+## Planned flagship tracks
+[Cost intelligence, disaster recovery, monitoring and incident response, and AI infrastructure](16-Career-and-Employer-Research/CAREER-READINESS-AND-FLAGSHIP-PROGRAM.md) are planned learning tracks, not verified completed projects.
