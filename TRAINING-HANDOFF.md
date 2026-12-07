@@ -109,3 +109,9 @@ Replace passive vocabulary drills within existing review time with flexible allo
 
 ## Approved career readiness upgrade — 2026-12-05
 Read [career readiness and flagship program](16-Career-and-Employer-Research/CAREER-READINESS-AND-FLAGSHIP-PROGRAM.md) on resume. Preserve latest checkpoint and integrated Feb 10–14 Security+ plan; use existing professional development time only before exam. All new tracks planned, no progress reset.
+
+
+## Session checkpoint — 2026-12-06 (supersedes older resume instructions)
+- Delayed recall and guided Core 1 Video 5 topic instruction (MDM) performed in conversation; actual video viewing not verified. Independent knowledge check and targeted verbal flashcard practice performed; mastery and practical validation remain pending. Private results excluded.
+- Next session: resume targeted retention and remediation, then fresh independent assessment and KAN-1 enterprise mobile security simulation (150 employees); preserve existing acceptance criteria and verify video prerequisite. Teach any unintroduced concepts before assessment. No formal lab completion or count change.
+- Continue daily pre/post lesson flashcards and 1/3/7/14/30-day reviews. Preserve February 10–14, 2027 conditional Security+ target, all existing curriculum and career tracks.
