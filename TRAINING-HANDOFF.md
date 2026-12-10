@@ -115,3 +115,6 @@ Read [career readiness and flagship program](16-Career-and-Employer-Research/CAR
 - Delayed recall and guided Core 1 Video 5 topic instruction (MDM) performed in conversation; actual video viewing not verified. Independent knowledge check and targeted verbal flashcard practice performed; mastery and practical validation remain pending. Private results excluded.
 - Next session: resume targeted retention and remediation, then fresh independent assessment and KAN-1 enterprise mobile security simulation (150 employees); preserve existing acceptance criteria and verify video prerequisite. Teach any unintroduced concepts before assessment. No formal lab completion or count change.
 - Continue daily pre/post lesson flashcards and 1/3/7/14/30-day reviews. Preserve February 10–14, 2027 conditional Security+ target, all existing curriculum and career tracks.
+
+## Approved employment-first accelerator — 2026-12-10
+Follow [Help Desk Employment Accelerator](HELP-DESK-EMPLOYMENT-ACCELERATOR.md) as the controlling near-term sequence. Apply immediately; Jan 7–14 interview readiness target, Feb 10–14 Security+ conditional. Preserve all verified progress and protocols. Resume Dec 6 checkpoint: MDM retention, independent assessment and KAN-1, then Windows/networking. No lab status changes.
