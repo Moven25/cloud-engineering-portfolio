@@ -118,3 +118,7 @@ Read [career readiness and flagship program](16-Career-and-Employer-Research/CAR
 
 ## Approved employment-first accelerator — 2026-12-10
 Follow [Help Desk Employment Accelerator](HELP-DESK-EMPLOYMENT-ACCELERATOR.md) as the controlling near-term sequence. Apply immediately; Jan 7–14 interview readiness target, Feb 10–14 Security+ conditional. Preserve all verified progress and protocols. Resume Dec 6 checkpoint: MDM retention, independent assessment and KAN-1, then Windows/networking. No lab status changes.
+
+
+## Approved employment acquisition program — 2026-12-10
+Follow [Employment Acquisition and Recruiter Engagement Program](16-Career-and-Employer-Research/EMPLOYMENT-ACQUISITION-PROGRAM.md). Preserve current MDM checkpoint, accelerator schedule and conditional Security+ deadline. Private application tracking and user-approved outreach; no progress changes.
