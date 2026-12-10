@@ -1,0 +1,10 @@
+# Employment Acquisition and Recruiter Engagement Program — approved 2026-12-10
+Integrate with Help Desk Employment Accelerator and existing career readiness program. Preserve MDM checkpoint, all 124 labs, five projects, teaching protocols and conditional Security+ Feb 10–14 2027. Use existing 30-minute daily application/documentation block; do not displace exam prerequisites.
+## Workflow
+Discover and verify openings; prioritize entry-level IT support, service desk, desktop, MSP and contract roles in greater Hartford, hybrid and CT-eligible remote. Target up to 40 quality applications weekly (20 onsite, 12 hybrid, 8 remote), 10 personalized recruiter messages, 15 relevant connections, two sanitized technical posts and two mock interviews, scaled to time and opportunity quality. Apply immediately, not after training. User approves and submits applications and outreach; never invent experience.
+## Private tracking
+Maintain application ID, employer, role, location, arrangement, salary, URL, discovery/application dates, status, resume version, recruiter, follow-up date, required skills, gaps, interview questions, feedback and next action. Separate recruiter contacts and interview records. Keep personal data and application records out of public GitHub. Status: identified, ready, applied, screening, interview, offer, rejected, closed. Mark applied only on confirmation. Follow up after 5–7 business days where appropriate.
+## LinkedIn
+Update headline, About, accurate employment dates, verified skills, Featured GitHub link, Open to Work preferences and banner. Publish only verified sanitized lab evidence; distinguish guided and independent work. User reviews and publishes profile changes and messages.
+## Review
+Daily record submissions and follow-ups; weekly calculate response, interview and offer conversion using confirmed applications, review source/arrangement effectiveness, and map employer skill gaps to existing labs. Prepare employer-specific mock interviews and salary negotiation. Preserve private scores. No automatic submissions or public personal records.
